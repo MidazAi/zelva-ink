@@ -16,11 +16,17 @@ Or in a terminal: `claude plugin marketplace add MidazAi/zelva-ink`, then `claud
 
 That's it. Skip to **3. Check it works** below. The rest of this page is for installing from the zip.
 
+## Or: upload the zip in the Claude desktop app
+
+1. Download the zip: [direct link](https://github.com/MidazAi/zelva-ink/archive/refs/heads/main.zip) (`zelva-ink-main.zip`, no account needed). Don't unzip it.
+2. In the Claude desktop app open **Customize** (bottom of the left sidebar) → **Plugins** → **Add** → **Upload plugin**, and choose `zelva-ink-main.zip`.
+3. Claude asks if you trust it: **Install**. (On a Mac, if Safari unzipped it, right-click the folder → **Compress** and upload that zip.)
+
 ## 1. Unzip and put the folder somewhere safe
 
 1. Unzip the zip you downloaded ([direct link](https://github.com/MidazAi/zelva-ink/archive/refs/heads/main.zip)). It contains one folder, `zelva-ink-main`.
 2. Move the `zelva-ink-main` folder to a place where it can stay, for example your **Documents** folder. Claude keeps reading it from there, so don't delete or move it later.
-3. Check you have the right folder: `zelva-ink-main` contains `README.md`, `INSTALL.md`, a `plugins` folder and a hidden `.claude-plugin` folder.
+3. Check you have the right folder: `zelva-ink-main` contains `README.md`, `INSTALL.md`, a `skills` folder and a hidden `.claude-plugin` folder.
    - Windows "Extract All" sometimes adds an extra folder around it (a second `zelva-ink-main` inside the first). Use the inner `zelva-ink-main` folder.
    - On a Mac, folders starting with a dot are hidden in Finder. That's normal (press Cmd+Shift+. to show them).
 
@@ -84,12 +90,12 @@ Start the CLI with the plugin loaded for this session only:
 
 Windows:
 ```
-claude --plugin-dir "C:\Users\YOU\Documents\zelva-ink-main\plugins\zelva-ink"
+claude --plugin-dir "C:\Users\YOU\Documents\zelva-ink-main"
 ```
 
 Mac:
 ```
-claude --plugin-dir "/Users/YOU/Documents/zelva-ink-main/plugins/zelva-ink"
+claude --plugin-dir "/Users/YOU/Documents/zelva-ink-main"
 ```
 
 ## 3. Check it works

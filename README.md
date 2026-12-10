@@ -39,6 +39,8 @@ Claude downloads the plugin from this page for you. No GitHub account needed.
 **Prefer a zip?** [Download it here](https://github.com/MidazAi/zelva-ink/archive/refs/heads/main.zip) (no account
 needed), unzip it, and follow **[INSTALL.md](INSTALL.md)**.
 
+In the Claude desktop app you can also upload that zip as it is: **Customize → Plugins → Add → Upload plugin** (don't unzip it).
+
 ## Quick start
 
 1. Make a new folder called `ink-shorts`. In the Claude app, open the **Code** tab and choose that folder.
@@ -56,7 +58,7 @@ Claude looks at the folder, tells you which step is next, and takes it one step 
 | `camera-moves` | glides the camera through the layers, timed to the words |
 | `frame-check` | checks every frame before you post: feet on the ground, faces, captions, cuts |
 
-The engine is in `plugins/zelva-ink/skills/make-ink-short/engine`, with the starter library in
+The engine is in `skills/make-ink-short/engine`, with the starter library in
 `engine/public/library` and a painted test scene (`farm-test`).
 
 ## What you need
