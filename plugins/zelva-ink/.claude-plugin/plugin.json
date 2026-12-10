@@ -1,0 +1,21 @@
+{
+  "name": "zelva-ink",
+  "displayName": "Zelva Ink (Free)",
+  "version": "2.0.0",
+  "description": "Free Claude plugin for making viral 2.5D painted graphic-novel Shorts (true stories in the Zelva style): a starter painted library (3 characters with poses and faces, 6 places, 3 props) brought to life in code - no Blender, no AI image or video tools needed. Five skills: make-ink-short (the whole 19-step workflow with every prompt from the tutorial), ink-style, story-formula, camera-moves and frame-check, plus the engine (the painted library, the 2.5D camera, walking, falls, faces on the words, captions and the frame-by-frame check).",
+  "author": {
+    "name": "Midaz"
+  },
+  "keywords": [
+    "youtube-shorts",
+    "animation",
+    "2.5d",
+    "graphic-novel",
+    "painted",
+    "storytelling",
+    "remotion",
+    "video",
+    "tutorial"
+  ],
+  "license": "MIT"
+}

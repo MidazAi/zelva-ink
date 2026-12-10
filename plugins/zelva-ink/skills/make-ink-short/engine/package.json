@@ -1,0 +1,26 @@
+{
+  "name": "ink-studio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Zelva-style 2.5D ink Shorts, drawn fully in code (Remotion). Part of the Zelva Ink Shorts kit by Midaz.",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "render": "remotion render",
+    "still": "remotion still",
+    "check": "node tools/rig_check.mjs",
+    "typecheck": "tsc --noEmit -p ."
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "@remotion/google-fonts": "4.0.547",
+    "@remotion/renderer": "4.0.547",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "keeper-test",
+  "title": "Step 3 test: a lighthouse keeper in his room",
+  "fps": 24, "width": 1080, "height": 1920, "duration": 5,
+  "captions": { "on": false },
+  "grade": { "warmth": 1, "grain": 0.3, "vignette": 0.6 },
+  "cast": [
+    {
+      "id": "keeper", "name": "The keeper", "build": "stout", "height": 1.0,
+      "skin": "#EFA08C", "hair": { "style": "short", "color": "#D8D2C8" },
+      "hat": { "type": "captain", "color": "#2E3556" },
+      "beard": "#E4DED4", "wrinkles": 2, "nose": "bulb",
+      "shirt": "#E9DFCB", "jacket": "#33406E", "pants": "#3A3348", "shoes": "#20141C",
+      "approved": true
+    }
+  ],
+  "sets": {
+    "room": {
+      "sky": "interior",
+      "sun": { "x": 540, "y": 700, "r": 60 },
+      "pieces": [
+        { "type": "wall", "x": 0, "z": 5.5, "w": 2600, "h": 1300 },
+        { "type": "table", "x": -330, "z": 3.8, "w": 320 },
+        { "type": "barrel", "x": 380, "z": 3.4 },
+        { "type": "rocks", "x": 200, "z": 2.0, "w": 90 }
+      ]
+    }
+  },
+  "shots": [
+    { "id": "s01", "line": "The keeper waits by the window.", "set": "room", "from": 0,
+      "camera": { "framing": "medium", "target": "keeper", "move": "glide-right", "amount": 1.2, "horizon": 880 },
+      "actors": [
+        { "who": "keeper", "x": 0, "z": 3.1, "pose": "hold", "hold": "lamp", "face": [{ "at": 0, "expr": "calm" }, { "at": 3, "expr": "determined" }], "turn": 0.3 }
+      ]
+    }
+  ]
+}

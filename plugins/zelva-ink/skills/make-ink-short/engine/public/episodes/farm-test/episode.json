@@ -1,0 +1,22 @@
+{
+ "id": "farm-test",
+ "title": "Painted test: the farmer comes home",
+ "look": "painted",
+ "fps": 24, "width": 1080, "height": 1920, "duration": 5,
+ "captions": { "on": false },
+ "psets": {
+  "farm": { "layers": [
+   { "src": "lib:sets/day/far", "depth": 9, "cover": true },
+   { "src": "lib:sets/farm/mid", "depth": 2.4, "cover": true },
+   { "src": "lib:sets/road/front", "depth": 0.72, "cover": true, "sway": 0.6 }
+  ] }
+ },
+ "pshots": [
+  { "id": "s01", "line": "The farmer walks home.", "from": 0, "set": "farm",
+    "camera": { "framing": "wide", "move": "glide-right", "amount": 1 },
+    "actors": [ { "who": "farmer", "pose": "walk", "x": 420, "y": 1780, "h": 760, "walk": { "dx": 90, "grow": 0.1 } } ] },
+  { "id": "s02", "line": "He stops.", "from": 2.6, "set": "farm",
+    "camera": { "framing": "close", "move": "push" },
+    "closeup": { "who": "farmer", "face": [ { "at": 2.6, "pose": "face-calm" }, { "at": 3.8, "pose": "face-happy" } ] } }
+ ]
+}

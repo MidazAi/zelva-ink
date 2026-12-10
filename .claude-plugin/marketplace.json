@@ -1,0 +1,34 @@
+{
+  "name": "midaz-ink-free",
+  "owner": {
+    "name": "Midaz"
+  },
+  "metadata": {
+    "description": "Free Claude plugin from Midaz (Make Money Online with AI): 2.5D painted graphic-novel Shorts made with Claude.",
+    "version": "2.0.0"
+  },
+  "plugins": [
+    {
+      "name": "zelva-ink",
+      "source": "./plugins/zelva-ink",
+      "description": "Make viral 2.5D painted graphic-novel Shorts with Claude: a starter painted library brought to life in code, the 19-step workflow with every prompt, the story formula, the camera moves and the frame-by-frame check.",
+      "version": "2.0.0",
+      "author": {
+        "name": "Midaz"
+      },
+      "license": "MIT",
+      "keywords": [
+        "youtube-shorts",
+        "animation",
+        "2.5d",
+        "graphic-novel",
+        "painted",
+        "storytelling",
+        "remotion",
+        "video",
+        "tutorial"
+      ],
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "tree-test",
+  "title": "Step 1 test: a tree in front of a hill",
+  "fps": 24, "width": 1080, "height": 1920, "duration": 3,
+  "captions": { "on": false },
+  "grade": { "warmth": 1, "grain": 0.3, "vignette": 0.5 },
+  "cast": [],
+  "sets": {
+    "hill": {
+      "sky": "sunset",
+      "sun": { "x": 620, "y": 760, "r": 120 },
+      "pieces": [
+        { "type": "mountains", "x": 0, "z": 60, "w": 5200, "h": 320 },
+        { "type": "hills", "x": 120, "z": 7, "w": 2400, "h": 640, "seed": 3 },
+        { "type": "tree", "x": -60, "z": 3, "h": 820, "seed": 6 },
+        { "type": "grass", "x": -100, "z": 1.8, "w": 900, "seed": 2 }
+      ]
+    }
+  },
+  "shots": [
+    { "id": "s01", "line": "A tree slides past a hill.", "set": "hill", "from": 0,
+      "camera": { "framing": "wide", "target": [0, -330, 3], "move": "glide-left", "amount": 1.6, "horizon": 1060 } }
+  ]
+}
